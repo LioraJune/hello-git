@@ -1,0 +1,13 @@
+# 依赖
+node_modules/
+# 编译产物
+dist/
+build/
+*.exe
+*.dll
+# 配置与密钥
+.env
+*.local
+# 系统文件
+.DS_Store
+Thumbs.db
